@@ -43,8 +43,7 @@ const MenuBar = ({ setIsMenuOpen, isMenuOpen }: MenuBarProps) => {
 
     return createPortal(
         // Overlay (click outside to close) + Sidebar
-        <div
-            className={`fixed inset-0 z-[100] bg-black/50 backdrop-blur-[2px] transition-all duration-300 ease-in-out ${isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}
+        <div className={`fixed inset-0 z-[100] bg-black/50 backdrop-blur-[2px] transition-all duration-300 ease-in-out ${isMenuOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}
             onClick={() => setIsMenuOpen(false)}
         >
             <div

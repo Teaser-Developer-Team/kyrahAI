@@ -49,17 +49,15 @@ export default function PolicyPage({
                     <div className="xl:grid gap-12 xl:grid-cols-2 flex flex-col ">
                         {/* Left Content */}
                         <div className="flex flex-col justify-center">
-                            <div className="space-y-6 pb-16">
+                            <div className="space-y-4 md:space-y-6 xl:pb-16">
                                 {/* Title */}
-                                <h1 className="display text-[2rem] md:text-[3.5rem] xl:text-[4.5rem] font-semibold text-neutral-9">
+                                <h1 className="display heading-32 md:!text-[3.375rem] xl:!text-[4.5rem] text-neutral-9">
                                     {title}
                                 </h1>
-
                                 {/* Description */}
                                 <p className="body-16-regular md:!text-[1.125rem] text-neutral-9">
                                     {description}
                                 </p>
-
                                 {/* Effective Date */}
                                 <p className="body-16-regular text-neutral-9 pt-10">
                                     {effectiveDate}
@@ -69,7 +67,7 @@ export default function PolicyPage({
 
                         {/* Right Illustration */}
                         <div className="flex justify-center">
-                            <div className="relative  pb-16 w-full max-w-[724px] h-[593px] order-2 xl:order-none">
+                            <div className="relative md:pb-16 md:w-[70%] w-[80%] max-w-[724px] h-[300px] md:h-[500px] order-2 xl:order-none">
                                 <Image
                                     src={illustrationSrc}
                                     alt={illustrationAlt}
@@ -87,7 +85,7 @@ export default function PolicyPage({
                 <div className="mx-auto max-w-7xl flex flex-col">
                     <div className="grid gap-12 xl:grid-cols-[3fr_1fr]">
                         {/* Main Content */}
-                        <div className="space-y-12">
+                        <div className="space-y-16">
                             {policies.map((policy: PolicyProps) => (
                                 <div key={policy.id} id={policy.id} className="space-y-4">
                                     <h2 className="body-18-regular md:!text-[1.375rem] uppercase tracking-wide text-neutral-9">
